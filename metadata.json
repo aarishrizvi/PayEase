@@ -1,0 +1,6 @@
+{
+  "name": "PayEase",
+  "description": "UPI-style digital payment and smart personal finance management simulator with predictive expense analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
